@@ -1,3 +1,13 @@
+## [1.07] (2026-12-18)
+
+### 🚀 Features
+
+* None
+
+### 🛠️ Fixes
+
+* map \config to RW for HTML
+
 ## [1.06] (2026-04-25)
 
 ### 🚀 Features
