@@ -63,4 +63,6 @@ bashio::var.json \
 bashio::log.info "Configuring HTML entry point"
 # Create folder if not existing
 # HTML Root + Web
-mkdir -p "$ROOT_DIR"/{src/{components,utils,assets},tests,docs,config,scripts}
+#mkdir -p "$ROOT_DIR"/{src/{components,utils,assets},tests,docs,config,scripts}
+# Copy file 
+#cp /tmp/setp/index_reload.html 
