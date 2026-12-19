@@ -23,7 +23,7 @@ options:
     altitude: "150, meter"
     start_of_week: 0
   Web:
-   HTML_ROOT: "weewx/weeex_sim"
+   HTML_ROOT: "/config/www/weewx/weeex_sim"
   RSYNC:
     enable: false
     server: ""
