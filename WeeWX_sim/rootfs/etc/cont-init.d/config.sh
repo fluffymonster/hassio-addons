@@ -59,3 +59,8 @@ bashio::var.json \
 	| tempio \
      -template /usr/share/tempio/skin.Seasons.titlebar.gtpl \
      -out /home/weewx/skins/Seasons/titlebar.inc
+
+bashio::log.info "Configuring HTML entry point"
+# Create folder if not existing
+# HTML Root + Web
+mkdir -p "$ROOT_DIR"/{src/{components,utils,assets},tests,docs,config,scripts}
