@@ -1,3 +1,13 @@
+## [1.08] (2026-12-20)
+
+### 🚀 Features
+
+* Create a HTML file for loading when using lovelace card (browser cache fix)
+
+### 🛠️ Fixes
+
+* None
+
 ## [1.07] (2026-12-18)
 
 ### 🚀 Features
