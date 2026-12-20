@@ -65,4 +65,4 @@ bashio::log.info "Configuring HTML entry point"
 # HTML Root + Web
 mkdir -p "$(bashio::config 'Web.HTML_ROOT')"
 # Copy file 
-cp /tmp/setp/index_reload.html  "$(bashio::config 'Web.HTML_ROOT')/index_reload.html"
+cp -f /tmp/setup/index_reload.html  "$(bashio::config 'Web.HTML_ROOT')/index_reload.html"
