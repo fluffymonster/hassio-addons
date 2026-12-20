@@ -1,7 +1,7 @@
 name: "WeeWX Gateway 2"
 description: "Weather capture server. Gateway 2"
 url: "https://github.com/fluffymonster/hassio-addons"
-version: "1.08"
+version: "1.10"
 slug: "weewx_g2"
 init: false
 arch:
@@ -23,7 +23,7 @@ options:
     altitude: "150, meter"
     start_of_week: 0
   Web:
-   HTML_ROOT: "weewx/weeex_g2"
+   HTML_ROOT: "/config/www/weewx/weeex_g2"
   RSYNC:
     enable: false
     server: ""
