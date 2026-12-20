@@ -1,7 +1,7 @@
 name: "WeeWX Simulator"
 description: "Weather capture server. Simulated"
 url: "https://github.com/fluffymonster/hassio-addons"
-version: "1.10"
+version: "1.11-beta.1"
 slug: "weewx_sim"
 init: false
 arch:
