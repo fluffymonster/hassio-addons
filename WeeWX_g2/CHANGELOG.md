@@ -9,7 +9,7 @@
 ### 🛠️ Fixes
 
 * Allow Config folder write access
-* Update weewx-mqtt has
+* Update weewx-mqtt hash
 
 ## [1.0.8] (2026-04-25)
 
