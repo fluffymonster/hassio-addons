@@ -2,6 +2,16 @@
 
 ### 🚀 Features
 
+* None
+
+### 🛠️ Fixes
+
+* Change message when RSYNC disabled
+
+## [1.11-beta.1] (2026-12-21)
+
+### 🚀 Features
+
 * Check RSYNC Enabled before creating key
 
 ### 🛠️ Fixes
