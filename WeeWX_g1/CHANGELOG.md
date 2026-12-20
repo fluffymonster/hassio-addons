@@ -1,3 +1,16 @@
+## [1.10] (2026-12-20)
+
+### 🚀 Features
+
+* Create a HTML file for loading when using lovelace card (browser cache fix)
+* html_root is full path
+* Allows non cache serving from Home Assisant, use iFrame to view index_reload.html
+
+### 🛠️ Fixes
+
+* Allow Config folder write access
+* Update weewx-mqtt hash
+
 ## [1.0.8] (2026-04-25)
 
 ### 🛠️ Fixes
