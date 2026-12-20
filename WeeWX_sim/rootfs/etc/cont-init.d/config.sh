@@ -27,7 +27,7 @@ then
 	bashio::log.info "Store RSYNC key"
 	sshpass -p "$(bashio::config 'RSYNC.password')" ssh-copy-id -o StrictHostKeyChecking=no ${RSYNC_URL} >/dev/null 2>&1
 else
-	bashio::log.info "No RSYNC password configured"
+	bashio::log.info "RSYNC disabled"
 fi
 bashio::log.info "Configuring WeeWX Simulator.."
 
