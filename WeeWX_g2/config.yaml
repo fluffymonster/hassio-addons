@@ -1,7 +1,7 @@
 name: "WeeWX Gateway 2"
 description: "Weather capture server. Gateway 2"
 url: "https://github.com/fluffymonster/hassio-addons"
-version: "1.10"
+version: "1.10.1"
 slug: "weewx_g2"
 init: false
 arch:
@@ -11,7 +11,7 @@ boot: auto
 startup: application
 map:
   - share:rw
-  - config
+  - config:rw
   - backup
 services:
   - mqtt:need
