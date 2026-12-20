@@ -1,3 +1,13 @@
+## [1.11-beta.1] (2026-12-21)
+
+### 🚀 Features
+
+* Check RSYNC Enabled before creating key
+
+### 🛠️ Fixes
+
+* None
+
 ## [1.10] (2026-12-20)
 
 ### 🚀 Features
