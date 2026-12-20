@@ -61,3 +61,10 @@ bashio::var.json \
      -template /usr/share/tempio/skin.Seasons.titlebar.gtpl \
      -out /home/weewx/skins/Seasons/titlebar.inc
 
+bashio::log.info "Configuring HTML entry point"
+# Create folder if not existing
+# HTML Root + Web
+mkdir -p "$(bashio::config 'Web.HTML_ROOT')"
+# Copy file 
+cp -f /tmp/setup/index_reload.html  "$(bashio::config 'Web.HTML_ROOT')/index_reload.html"
+
