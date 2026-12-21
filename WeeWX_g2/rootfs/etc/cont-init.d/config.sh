@@ -21,16 +21,15 @@ then
 	rm ~/.ssh/known_hosts
 fi
 
-if bashio::config.has_value "RSYNC.password"
-# we should test if RSYNC.password is set or report error at least
+#if bashio::config.has_value "RSYNC.password"
+if bashio::config.true "RSYNC.enable"
 then
 	bashio::log.info "Store RSYNC key"
 	sshpass -p "$(bashio::config 'RSYNC.password')" ssh-copy-id -o StrictHostKeyChecking=no ${RSYNC_URL} >/dev/null 2>&1
 else
-	bashio::log.info "No RSYNC password configured"
+	bashio::log.info "RSYNC disabled"
 fi
-
-bashio::log.info "Configuring WeeWX Service.."
+bashio::log.info "Configuring WeeWX Simulator.."
 
 bashio::var.json \
 	Station_location "$(bashio::config 'Station.location')" \
